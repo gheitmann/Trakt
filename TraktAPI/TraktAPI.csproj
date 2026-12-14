@@ -1,0 +1,221 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F9354E34-2955-4E54-AFB2-040236542D19}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TraktAPI</RootNamespace>
+    <AssemblyName>TraktAPI</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\Externals\Newtonsoft.Json.dll</HintPath>
+      <Aliases>nsoft</Aliases>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DataModels\TraktHiddenItem.cs" />
+    <Compile Include="DataModels\TraktAccount.cs" />
+    <Compile Include="DataModels\TraktActivity.cs" />
+    <Compile Include="DataModels\TraktAuthenticationToken.cs" />
+    <Compile Include="DataModels\TraktFavoriteItem.cs" />
+    <Compile Include="DataModels\TraktListPopular.cs" />
+    <Compile Include="DataModels\TraktListsPopular.cs" />
+    <Compile Include="DataModels\TraktListsTrending.cs" />
+    <Compile Include="DataModels\TraktListTrending.cs" />
+    <Compile Include="DataModels\TraktShowsFavorited.cs" />
+    <Compile Include="DataModels\TraktMoviesFavorited.cs" />
+    <Compile Include="DataModels\TraktPlexId.cs" />
+    <Compile Include="DataModels\TraktMediaInfo.cs" />
+    <Compile Include="DataModels\TraktMovieCalendar.cs" />
+    <Compile Include="DataModels\TraktShowCalendar.cs" />
+    <Compile Include="DataModels\TraktCharacter.cs" />
+    <Compile Include="DataModels\TraktClientCode.cs" />
+    <Compile Include="DataModels\TraktClientId.cs" />
+    <Compile Include="DataModels\TraktComment.cs" />
+    <Compile Include="DataModels\TraktCommentItem.cs" />
+    <Compile Include="DataModels\TraktComments.cs" />
+    <Compile Include="DataModels\TraktCredits.cs" />
+    <Compile Include="DataModels\TraktCrew.cs" />
+    <Compile Include="DataModels\TraktDeviceCode.cs" />
+    <Compile Include="DataModels\TraktEpisode.cs" />
+    <Compile Include="DataModels\TraktEpisodeCollected.cs" />
+    <Compile Include="DataModels\TraktEpisodeHistory.cs" />
+    <Compile Include="DataModels\TraktEpisodeId.cs" />
+    <Compile Include="DataModels\TraktEpisodeRated.cs" />
+    <Compile Include="DataModels\TraktEpisodeSummary.cs" />
+    <Compile Include="DataModels\TraktEpisodeSummaryEx.cs" />
+    <Compile Include="DataModels\TraktEpisodeWatched.cs" />
+    <Compile Include="DataModels\TraktEpisodeWatchlist.cs" />
+    <Compile Include="DataModels\TraktFollowerRequest.cs" />
+    <Compile Include="DataModels\TraktId.cs" />
+    <Compile Include="DataModels\TraktImage.cs" />
+    <Compile Include="DataModels\TraktJob.cs" />
+    <Compile Include="DataModels\TraktLastSyncActivities.cs" />
+    <Compile Include="DataModels\TraktLike.cs" />
+    <Compile Include="DataModels\TraktLikes.cs" />
+    <Compile Include="DataModels\TraktList.cs" />
+    <Compile Include="DataModels\TraktListDetail.cs" />
+    <Compile Include="DataModels\TraktListItem.cs" />
+    <Compile Include="DataModels\TraktMovie.cs" />
+    <Compile Include="DataModels\TraktMovieAnticipated.cs" />
+    <Compile Include="DataModels\TraktMovieBoxOffice.cs" />
+    <Compile Include="DataModels\TraktMovieCollected.cs" />
+    <Compile Include="DataModels\TraktMovieHistory.cs" />
+    <Compile Include="DataModels\TraktMovieId.cs" />
+    <Compile Include="DataModels\TraktMovieRated.cs" />
+    <Compile Include="DataModels\TraktMoviesAnticipated.cs" />
+    <Compile Include="DataModels\TraktMoviesPopular.cs" />
+    <Compile Include="DataModels\TraktMoviesTrending.cs" />
+    <Compile Include="DataModels\TraktMovieSummary.cs" />
+    <Compile Include="DataModels\TraktMoviesUpdated.cs" />
+    <Compile Include="DataModels\TraktMovieTrending.cs" />
+    <Compile Include="DataModels\TraktMovieUpdate.cs" />
+    <Compile Include="DataModels\TraktMovieWatched.cs" />
+    <Compile Include="DataModels\TraktMovieWatchlist.cs" />
+    <Compile Include="DataModels\TraktNetworkApproval.cs" />
+    <Compile Include="DataModels\TraktNetworkFriend.cs" />
+    <Compile Include="DataModels\TraktNetworkUser.cs" />
+    <Compile Include="DataModels\TraktPagination.cs" />
+    <Compile Include="DataModels\TraktPerson.cs" />
+    <Compile Include="DataModels\TraktPersonId.cs" />
+    <Compile Include="DataModels\TraktPersonMovieCast.cs" />
+    <Compile Include="DataModels\TraktPersonMovieCredits.cs" />
+    <Compile Include="DataModels\TraktPersonMovieCrew.cs" />
+    <Compile Include="DataModels\TraktPersonMovieJob.cs" />
+    <Compile Include="DataModels\TraktPersonShowCast.cs" />
+    <Compile Include="DataModels\TraktPersonShowCredits.cs" />
+    <Compile Include="DataModels\TraktPersonShowCrew.cs" />
+    <Compile Include="DataModels\TraktPersonShowJob.cs" />
+    <Compile Include="DataModels\TraktPersonSummary.cs" />
+    <Compile Include="DataModels\TraktRating.cs" />
+    <Compile Include="DataModels\TraktRatingDistribution.cs" />
+    <Compile Include="DataModels\TraktRefreshToken.cs" />
+    <Compile Include="DataModels\TraktScrobble.cs" />
+    <Compile Include="DataModels\TraktScrobbleEpisode.cs" />
+    <Compile Include="DataModels\TraktScrobbleMovie.cs" />
+    <Compile Include="DataModels\TraktScrobbleResponse.cs" />
+    <Compile Include="DataModels\TraktSearchResult.cs" />
+    <Compile Include="DataModels\TraktSeason.cs" />
+    <Compile Include="DataModels\TraktSeasonId.cs" />
+    <Compile Include="DataModels\TraktSeasonRated.cs" />
+    <Compile Include="DataModels\TraktSeasonSummary.cs" />
+    <Compile Include="DataModels\TraktSeasonWatchList.cs" />
+    <Compile Include="DataModels\TraktSharingText.cs" />
+    <Compile Include="DataModels\TraktShow.cs" />
+    <Compile Include="DataModels\TraktShowAnticipated.cs" />
+    <Compile Include="DataModels\TraktShowId.cs" />
+    <Compile Include="DataModels\TraktShowRated.cs" />
+    <Compile Include="DataModels\TraktShowsAnticipated.cs" />
+    <Compile Include="DataModels\TraktShowsPopular.cs" />
+    <Compile Include="DataModels\TraktShowsTrending.cs" />
+    <Compile Include="DataModels\TraktShowSummary.cs" />
+    <Compile Include="DataModels\TraktShowsUpdated.cs" />
+    <Compile Include="DataModels\TraktShowTrending.cs" />
+    <Compile Include="DataModels\TraktShowUpdate.cs" />
+    <Compile Include="DataModels\TraktShowWatchlist.cs" />
+    <Compile Include="DataModels\TraktSocialConnection.cs" />
+    <Compile Include="DataModels\TraktStatus.cs" />
+    <Compile Include="DataModels\TraktSyncAll.cs" />
+    <Compile Include="DataModels\TraktSyncEpisodeCollected.cs" />
+    <Compile Include="DataModels\TraktSyncEpisodeRated.cs" />
+    <Compile Include="DataModels\TraktSyncEpisodes.cs" />
+    <Compile Include="DataModels\TraktSyncEpisodesCollected.cs" />
+    <Compile Include="DataModels\TraktSyncEpisodesRated.cs" />
+    <Compile Include="DataModels\TraktSyncEpisodesWatched.cs" />
+    <Compile Include="DataModels\TraktSyncEpisodeWatched.cs" />
+    <Compile Include="DataModels\TraktSyncHiddenItems.cs" />
+    <Compile Include="DataModels\TraktSyncMovieCollected.cs" />
+    <Compile Include="DataModels\TraktSyncMovieRated.cs" />
+    <Compile Include="DataModels\TraktSyncMovies.cs" />
+    <Compile Include="DataModels\TraktSyncMoviesCollected.cs" />
+    <Compile Include="DataModels\TraktSyncMoviesRated.cs" />
+    <Compile Include="DataModels\TraktSyncMoviesWatched.cs" />
+    <Compile Include="DataModels\TraktSyncMovieWatched.cs" />
+    <Compile Include="DataModels\TraktSyncPlayback.cs" />
+    <Compile Include="DataModels\TraktSyncResponse.cs" />
+    <Compile Include="DataModels\TraktSyncSeasonEx.cs" />
+    <Compile Include="DataModels\TraktSyncSeasonRatedEx.cs" />
+    <Compile Include="DataModels\TraktSyncSeasonsEx.cs" />
+    <Compile Include="DataModels\TraktSyncSeasonsRatedEx.cs" />
+    <Compile Include="DataModels\TraktSyncShowCollectedEx.cs" />
+    <Compile Include="DataModels\TraktSyncShowEx.cs" />
+    <Compile Include="DataModels\TraktSyncShowRated.cs" />
+    <Compile Include="DataModels\TraktSyncShowRatedEx.cs" />
+    <Compile Include="DataModels\TraktSyncShows.cs" />
+    <Compile Include="DataModels\TraktSyncShowsCollectedEx.cs" />
+    <Compile Include="DataModels\TraktSyncShowsEx.cs" />
+    <Compile Include="DataModels\TraktSyncShowsRated.cs" />
+    <Compile Include="DataModels\TraktSyncShowsRatedEx.cs" />
+    <Compile Include="DataModels\TraktSyncShowsWatchedEx.cs" />
+    <Compile Include="DataModels\TraktSyncShowWatchedEx.cs" />
+    <Compile Include="DataModels\TraktUser.cs" />
+    <Compile Include="DataModels\TraktUserId.cs" />
+    <Compile Include="DataModels\TraktUserImages.cs" />
+    <Compile Include="DataModels\TraktUserStatistics.cs" />
+    <Compile Include="DataModels\TraktUserSummary.cs" />
+    <Compile Include="DataModels\TraktUserToken.cs" />
+    <Compile Include="Enums\TraktEnums.cs" />
+    <Compile Include="Extensions\DateTimeExtensions.cs" />
+    <Compile Include="Extensions\EnumerableExtensions.cs" />
+    <Compile Include="Extensions\JsonExtensions.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="TraktAPI.cs" />
+    <Compile Include="DataModels\TraktSettings.cs" />
+    <Compile Include="DataModels\TraktHiddenItems.cs" />
+    <Compile Include="TraktURIs.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,784 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{63CC7924-F7B5-47C9-92A4-08428D9C5F9C}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TraktPlugin</RootNamespace>
+    <AssemblyName>TraktPlugin</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release12|AnyCPU'">
+    <OutputPath>bin\Release12\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <CodeAnalysisLogFile>bin\Release\TraktPlugin.dll.CodeAnalysisLog.xml</CodeAnalysisLogFile>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRuleSetDirectories>;C:\Program Files\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\\Rule Sets</CodeAnalysisRuleSetDirectories>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisRuleDirectories>;C:\Program Files\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\FxCop\\Rules</CodeAnalysisRuleDirectories>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug12|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug12\</OutputPath>
+    <DefineConstants>TRACE;DEBUG</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <CodeAnalysisLogFile>bin\Debug\TraktPlugin.dll.CodeAnalysisLog.xml</CodeAnalysisLogFile>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRuleSetDirectories>;C:\Program Files\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\\Rule Sets</CodeAnalysisRuleSetDirectories>
+    <CodeAnalysisRuleDirectories>;C:\Program Files\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\FxCop\\Rules</CodeAnalysisRuleDirectories>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ArgusTV.DataContracts">
+      <HintPath>..\Externals\ArgusTV.DataContracts.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="ArgusTV.ServiceAgents">
+      <HintPath>..\Externals\ArgusTV.ServiceAgents.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="ArgusTV.ServiceContracts">
+      <HintPath>..\Externals\ArgusTV.ServiceContracts.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="ArgusTV.UI.MediaPortal">
+      <HintPath>..\Externals\ArgusTV.UI.MediaPortal.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Common.GUIPlugins">
+      <HintPath>..\Externals\Common.GUIPlugins.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Common.Utils">
+      <HintPath>..\Externals\Common.Utils.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Core">
+      <HintPath>..\Externals\Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Cornerstone">
+      <HintPath>..\Externals\Cornerstone.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Databases">
+      <HintPath>..\Externals\Databases.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Dialogs">
+      <HintPath>..\Externals\Dialogs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Gentle.Common">
+      <HintPath>..\Externals\Gentle.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Gentle.Framework">
+      <HintPath>..\Externals\Gentle.Framework.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="GUIVideos">
+      <HintPath>..\Externals\GUIVideos.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MovingPictures">
+      <HintPath>..\Externals\MovingPictures.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MP-TVSeries">
+      <HintPath>..\Externals\MP-TVSeries.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MPEIPlugin">
+      <HintPath>..\Externals\MPEIPlugin.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MyFilms">
+      <HintPath>..\Externals\MyFilms.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\Externals\Newtonsoft.Json.dll</HintPath>
+      <Aliases>nsoft</Aliases>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="OnlineVideos">
+      <HintPath>..\Externals\OnlineVideos.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="OnlineVideos.MediaPortal1">
+      <HintPath>..\Externals\OnlineVideos.MediaPortal1.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel.Web" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Trailers">
+      <HintPath>..\Externals\Trailers.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="TvBusinessLayer">
+      <HintPath>..\Externals\TvBusinessLayer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="TVDatabase">
+      <HintPath>..\Externals\TVDatabase.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="TvPlugin">
+      <HintPath>..\Externals\TvPlugin.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Utils">
+      <HintPath>..\Externals\Utils.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Cache\TmdbCache.cs" />
+    <Compile Include="Configuration\AddPathPopup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\AddPathPopup.designer.cs">
+      <DependentUpon>AddPathPopup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Configuration\AuthorizationPopup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\AuthorizationPopup.Designer.cs">
+      <DependentUpon>AuthorizationPopup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Configuration\ConfigConnector.cs" />
+    <Compile Include="Configuration\Configuration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\Configuration.Designer.cs">
+      <DependentUpon>Configuration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Configuration\FolderList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\FolderList.Designer.cs">
+      <DependentUpon>FolderList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Configuration\MovieSelect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\MovieSelect.Designer.cs">
+      <DependentUpon>MovieSelect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Configuration\SeriesSelect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\SeriesSelect.Designer.cs">
+      <DependentUpon>SeriesSelect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cornerstone.MP\AsyncImageResource.cs" />
+    <Compile Include="Cornerstone.MP\ImageSwapper.cs" />
+    <Compile Include="Extensions\DateExtensions.cs" />
+    <Compile Include="Extensions\EnumerableExtensions.cs" />
+    <Compile Include="Extensions\MathExtensions.cs" />
+    <Compile Include="GUI\GUIAnticipatedMovies.cs" />
+    <Compile Include="GUI\GUIBoxOffice.cs" />
+    <Compile Include="GUI\GUICalendarMovies.cs" />
+    <Compile Include="GUI\GUICreditsMovie.cs" />
+    <Compile Include="GUI\GUICreditsShow.cs" />
+    <Compile Include="GUI\GUIAnticipatedShows.cs" />
+    <Compile Include="GUI\GUIFavoritedShows.cs" />
+    <Compile Include="GUI\GUIListsMenu.cs" />
+    <Compile Include="GUI\GUICommon.cs" />
+    <Compile Include="GUI\GUIDialogMultiSelect.cs" />
+    <Compile Include="GUI\GUIListItemSorter.cs" />
+    <Compile Include="GUI\GUIListItems.cs" />
+    <Compile Include="GUI\GUIListItems\GUICustomListItem.cs" />
+    <Compile Include="GUI\GUIListItems\GUIEpisodeListItem.cs" />
+    <Compile Include="GUI\GUIListItems\GUIMovieListItem.cs" />
+    <Compile Include="GUI\GUIListItems\GUIPersonListItem.cs" />
+    <Compile Include="GUI\GUIListItems\GUISeasonListItem.cs" />
+    <Compile Include="GUI\GUIListItems\GUIShowListItem.cs" />
+    <Compile Include="GUI\GUIListItems\GUIUserListItem.cs" />
+    <Compile Include="GUI\GUILists.cs" />
+    <Compile Include="GUI\GUIPersonMovieCredits.cs" />
+    <Compile Include="GUI\GUIMoviesMenu.cs" />
+    <Compile Include="GUI\GUINetwork.cs" />
+    <Compile Include="GUI\GUIPersonShowCredits.cs" />
+    <Compile Include="GUI\GUIPersonSummary.cs" />
+    <Compile Include="GUI\GUIDialogPinCode.cs" />
+    <Compile Include="GUI\GUIPopular.cs" />
+    <Compile Include="GUI\GUIPopularMovies.cs" />
+    <Compile Include="GUI\GUIPopularShows.cs" />
+    <Compile Include="GUI\GUIRecentAddedEpisodes.cs" />
+    <Compile Include="GUI\GUIRecentAddedMovies.cs" />
+    <Compile Include="GUI\GUIRecentShouts.cs" />
+    <Compile Include="GUI\GUIRelatedMovies.cs" />
+    <Compile Include="GUI\GUIRelatedShows.cs" />
+    <Compile Include="GUI\GUISearch.cs" />
+    <Compile Include="GUI\GUISearchEpisodes.cs" />
+    <Compile Include="GUI\GUISearchMovies.cs" />
+    <Compile Include="GUI\GUISearchPeople.cs" />
+    <Compile Include="GUI\GUISearchShows.cs" />
+    <Compile Include="GUI\GUISearchUsers.cs" />
+    <Compile Include="GUI\GUISeasonEpisodes.cs" />
+    <Compile Include="GUI\GUISettingsAccount.cs" />
+    <Compile Include="GUI\GUISettings.cs" />
+    <Compile Include="GUI\GUISettingsGeneral.cs" />
+    <Compile Include="GUI\GUISettingsPlugins.cs" />
+    <Compile Include="GUI\GUIShouts.cs" />
+    <Compile Include="GUI\GUIShowSeasons.cs" />
+    <Compile Include="GUI\GUIRecentWatchedEpisodes.cs" />
+    <Compile Include="GUI\GUIRecentWatchedMovies.cs" />
+    <Compile Include="GUI\GUIFavoritedMovies.cs" />
+    <Compile Include="GUI\GUITVMenu.cs" />
+    <Compile Include="GUI\GUIUserFavoriteShows.cs" />
+    <Compile Include="GUI\GUIUserProfile.cs" />
+    <Compile Include="GUI\GUIWatchListEpisodes.cs" />
+    <Compile Include="GUI\GUIRecommendationsMovies.cs" />
+    <Compile Include="GUI\GUIRecommendationsShows.cs" />
+    <Compile Include="GUI\GUITrendingShows.cs" />
+    <Compile Include="GUI\GUIRateDialog.cs" />
+    <Compile Include="GUI\GUITrendingMovies.cs" />
+    <Compile Include="GUI\GUIRecommendations.cs" />
+    <Compile Include="GUI\GUIBackgroundTask.cs" />
+    <Compile Include="GUI\GUICalendarTV.cs" />
+    <Compile Include="GUI\GUIExtensions.cs" />
+    <Compile Include="GUI\GUIImageHandler.cs" />
+    <Compile Include="GUI\GUIUserFavoriteMovies.cs" />
+    <Compile Include="GUI\GUIWatchListMovies.cs" />
+    <Compile Include="GUI\GUIWatchListShows.cs" />
+    <Compile Include="Extensions\SecurityExtensions.cs" />
+    <Compile Include="Extensions\StringExtensions.cs" />
+    <Compile Include="TmdbAPI\DataModels\TmdbConfiguration.cs" />
+    <Compile Include="TmdbAPI\DataModels\TmdbEpisodeImages.cs" />
+    <Compile Include="TmdbAPI\DataModels\TmdbImage.cs" />
+    <Compile Include="TmdbAPI\DataModels\TmdbMovieImages.cs" />
+    <Compile Include="TmdbAPI\DataModels\TmdbPersonImages.cs" />
+    <Compile Include="TmdbAPI\DataModels\TmdbRequestAge.cs" />
+    <Compile Include="TmdbAPI\DataModels\TmdbSeasonImages.cs" />
+    <Compile Include="TmdbAPI\DataModels\TmdbShowImages.cs" />
+    <Compile Include="TmdbAPI\Extensions\JsonExtensions.cs" />
+    <Compile Include="TmdbAPI\TmdbAPI.cs" />
+    <Compile Include="TmdbAPI\TmdbURIs.cs" />
+    <Compile Include="Cache\TraktCache.cs" />
+    <Compile Include="TraktCredentials.cs" />
+    <Compile Include="TraktDashboard.cs" />
+    <Compile Include="TraktGenres.cs" />
+    <Compile Include="TraktHandlers\ArgusRecordings.cs" />
+    <Compile Include="TraktHandlers\ArgusTVLive.cs" />
+    <Compile Include="TraktHandlers\MyFilms.cs" />
+    <Compile Include="TraktHandlers\MyTVLive.cs" />
+    <Compile Include="TraktHandlers\MyTVRecordings.cs" />
+    <Compile Include="TraktHandlers\OnlineVideos.cs" />
+    <Compile Include="TraktHelper.cs" />
+    <Compile Include="TraktLists.cs" />
+    <Compile Include="TraktSkinSettings.cs" />
+    <Compile Include="TraktTranslations.cs" />
+    <Compile Include="GUI\GUITrending.cs" />
+    <Compile Include="GUI\GUIUtils.cs" />
+    <Compile Include="GUI\GUIWatchList.cs" />
+    <Compile Include="TraktHandlers\ITraktHandler.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="TraktHandlers\BasicHandler.cs" />
+    <Compile Include="TraktHandlers\MovingPictures.cs" />
+    <Compile Include="TraktHandlers\MyVideos.cs" />
+    <Compile Include="TraktHandlers\TVSeries.cs" />
+    <Compile Include="TraktLogger.cs" />
+    <Compile Include="TraktPlugin.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TraktSettings.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Configuration\AddPathPopup.resx">
+      <DependentUpon>AddPathPopup.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AuthorizationPopup.resx">
+      <DependentUpon>AuthorizationPopup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\Configuration.resx">
+      <DependentUpon>Configuration.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\FolderList.resx">
+      <DependentUpon>FolderList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\MovieSelect.resx">
+      <DependentUpon>MovieSelect.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\SeriesSelect.resx">
+      <DependentUpon>SeriesSelect.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Images\arrow_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Images\arrow_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\Images\icon_faded.png" />
+    <EmbeddedResource Include="Resources\Images\icon_normal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Images\list-add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Images\list-remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TraktAPI\TraktAPI.csproj">
+      <Project>{f9354e34-2955-4e54-afb2-040236542d19}</Project>
+      <Name>TraktAPI</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\Images\InstallSideImage.png" />
+    <Content Include="Resources\Images\paypal.png" />
+    <Content Include="Resources\Images\trakt.png" />
+    <Content Include="Resources\Images\trakt_invert.png" />
+    <Content Include="Resources\Languages\ar.xml" />
+    <Content Include="Resources\Languages\bg.xml" />
+    <Content Include="Resources\Languages\ca.xml" />
+    <Content Include="Resources\Languages\cs.xml" />
+    <Content Include="Resources\Languages\da.xml">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Resources\Languages\de.xml">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Resources\Languages\el.xml" />
+    <Content Include="Resources\Languages\en-US.xml">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Resources\Languages\es.xml" />
+    <Content Include="Resources\Languages\et.xml" />
+    <Content Include="Resources\Languages\fi.xml" />
+    <Content Include="Resources\Languages\fr.xml" />
+    <Content Include="Resources\Languages\he.xml" />
+    <Content Include="Resources\Languages\hi.xml" />
+    <Content Include="Resources\Languages\hr.xml" />
+    <Content Include="Resources\Languages\hu.xml" />
+    <Content Include="Resources\Languages\id.xml" />
+    <Content Include="Resources\Languages\is.xml" />
+    <Content Include="Resources\Languages\it.xml" />
+    <Content Include="Resources\Languages\ko.xml" />
+    <Content Include="Resources\Languages\ku.xml" />
+    <Content Include="Resources\Languages\lt.xml" />
+    <Content Include="Resources\Languages\nb.xml" />
+    <Content Include="Resources\Languages\nl.xml" />
+    <Content Include="Resources\Languages\no.xml">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Resources\Languages\pl.xml" />
+    <Content Include="Resources\Languages\pt-BR.xml" />
+    <Content Include="Resources\Languages\pt.xml" />
+    <Content Include="Resources\Languages\ro.xml" />
+    <Content Include="Resources\Languages\ru.xml" />
+    <Content Include="Resources\Languages\sk.xml" />
+    <Content Include="Resources\Languages\sl.xml" />
+    <Content Include="Resources\Languages\sq.xml" />
+    <Content Include="Resources\Languages\sr.xml" />
+    <Content Include="Resources\Languages\sv.xml" />
+    <Content Include="Resources\Languages\tr.xml" />
+    <Content Include="Resources\Languages\uk.xml" />
+    <Content Include="Resources\Languages\vi.xml" />
+    <Content Include="Resources\Languages\zh.xml" />
+    <Content Include="Resources\Skins\DefaultWide\DialogMultiSelect.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Media\defaultTraktEpisode.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\defaultTraktEpisodeBig.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\defaultTraktPoster.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\defaultTraktPosterBig.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\defaultTraktUser.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\defaultTraktUserBig.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\hate.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\heart-1.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\heart-10.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\heart-2.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\heart-3.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\heart-4.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\heart-5.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\heart-6.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\heart-7.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\heart-8.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\heart-9.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\heart-off.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\isupdate.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\Logos\trakt.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\love.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\rate.hate.off.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\rate.hate.on.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\rate.love.off.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\rate.love.on.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktActivityCollected.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktActivityHate.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktActivityList.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktActivityLove.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktActivityShout.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktActivityWatched.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktActivityWatching.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktActivityWatchlist.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktCollectionIcon.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktHate.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktHeart1.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktHeart10.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktHeart2.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktHeart3.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktHeart4.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktHeart5.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktHeart6.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktHeart7.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktHeart8.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktHeart9.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktLibrary.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktLoginFieldFocus.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktLoginFieldNoFocus.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktLove.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktNetworkIcon.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktNextWeek.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktSeenIt.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktSeenItLibrary.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktUserProfile.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktWatchedIcon.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktWatchList.png" />
+    <Content Include="Resources\Skins\DefaultWide\Media\traktWatchListLibrary.png" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.AccountDialog.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Calendar.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Common.Facade.Episodes.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Common.Facade.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Common.Fanart.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Common.Properties.Episodes.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Common.Properties.Movies.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Common.Properties.People.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Common.Properties.Shows.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Common.Properties.Users.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Common.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Dashboard.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.List.Items.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Lists.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Network.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.RateDialog.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.RecentAdded.Episodes.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.RecentAdded.Movies.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.RecentShouts.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.RecentWatched.Episodes.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.RecentWatched.Movies.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Recommendations.Movies.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Recommendations.Shows.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Recommendations.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Related.Movies.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Related.Shows.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Search.Episodes.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Search.Movies.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Search.People.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Search.Shows.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Search.Users.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Search.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Season.Episodes.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Settings.Account.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Settings.General.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Settings.Plugins.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Settings.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Shouts.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Show.Seasons.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.SkinSettings.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Trending.Movies.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Trending.Shows.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.Trending.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.UserProfile.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.WatchList.Episodes.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.WatchList.Movies.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.WatchList.Shows.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.WatchList.xml" />
+    <Content Include="Resources\Skins\DefaultWide\Trakt.xml" />
+    <Content Include="Resources\Skins\Default\DialogMultiSelect.xml" />
+    <Content Include="Resources\Skins\Default\Media\defaultTraktEpisode.png" />
+    <Content Include="Resources\Skins\Default\Media\defaultTraktEpisodeBig.png" />
+    <Content Include="Resources\Skins\Default\Media\defaultTraktPoster.png" />
+    <Content Include="Resources\Skins\Default\Media\defaultTraktPosterBig.png" />
+    <Content Include="Resources\Skins\Default\Media\defaultTraktUser.png" />
+    <Content Include="Resources\Skins\Default\Media\defaultTraktUserBig.png" />
+    <Content Include="Resources\Skins\Default\Media\hate.png" />
+    <Content Include="Resources\Skins\Default\Media\heart-1.png" />
+    <Content Include="Resources\Skins\Default\Media\heart-10.png" />
+    <Content Include="Resources\Skins\Default\Media\heart-2.png" />
+    <Content Include="Resources\Skins\Default\Media\heart-3.png" />
+    <Content Include="Resources\Skins\Default\Media\heart-4.png" />
+    <Content Include="Resources\Skins\Default\Media\heart-5.png" />
+    <Content Include="Resources\Skins\Default\Media\heart-6.png" />
+    <Content Include="Resources\Skins\Default\Media\heart-7.png" />
+    <Content Include="Resources\Skins\Default\Media\heart-8.png" />
+    <Content Include="Resources\Skins\Default\Media\heart-9.png" />
+    <Content Include="Resources\Skins\Default\Media\heart-off.png" />
+    <Content Include="Resources\Skins\Default\Media\isupdate.png" />
+    <Content Include="Resources\Skins\Default\Media\Logos\trakt.png" />
+    <Content Include="Resources\Skins\Default\Media\love.png" />
+    <Content Include="Resources\Skins\Default\Media\rate.hate.off.png" />
+    <Content Include="Resources\Skins\Default\Media\rate.hate.on.png" />
+    <Content Include="Resources\Skins\Default\Media\rate.love.off.png" />
+    <Content Include="Resources\Skins\Default\Media\rate.love.on.png" />
+    <Content Include="Resources\Skins\Default\Media\traktActivityCollected.png" />
+    <Content Include="Resources\Skins\Default\Media\traktActivityHate.png" />
+    <Content Include="Resources\Skins\Default\Media\traktActivityList.png" />
+    <Content Include="Resources\Skins\Default\Media\traktActivityLove.png" />
+    <Content Include="Resources\Skins\Default\Media\traktActivityShout.png" />
+    <Content Include="Resources\Skins\Default\Media\traktActivityWatched.png" />
+    <Content Include="Resources\Skins\Default\Media\traktActivityWatching.png" />
+    <Content Include="Resources\Skins\Default\Media\traktActivityWatchlist.png" />
+    <Content Include="Resources\Skins\Default\Media\traktCollectionIcon.png" />
+    <Content Include="Resources\Skins\Default\Media\traktHate.png" />
+    <Content Include="Resources\Skins\Default\Media\traktHeart1.png" />
+    <Content Include="Resources\Skins\Default\Media\traktHeart10.png" />
+    <Content Include="Resources\Skins\Default\Media\traktHeart2.png" />
+    <Content Include="Resources\Skins\Default\Media\traktHeart3.png" />
+    <Content Include="Resources\Skins\Default\Media\traktHeart4.png" />
+    <Content Include="Resources\Skins\Default\Media\traktHeart5.png" />
+    <Content Include="Resources\Skins\Default\Media\traktHeart6.png" />
+    <Content Include="Resources\Skins\Default\Media\traktHeart7.png" />
+    <Content Include="Resources\Skins\Default\Media\traktHeart8.png" />
+    <Content Include="Resources\Skins\Default\Media\traktHeart9.png" />
+    <Content Include="Resources\Skins\Default\Media\traktLibrary.png" />
+    <Content Include="Resources\Skins\Default\Media\traktLoginFieldFocus.png" />
+    <Content Include="Resources\Skins\Default\Media\traktLoginFieldNoFocus.png" />
+    <Content Include="Resources\Skins\Default\Media\traktLove.png" />
+    <Content Include="Resources\Skins\Default\Media\traktNetworkIcon.png" />
+    <Content Include="Resources\Skins\Default\Media\traktNextWeek.png" />
+    <Content Include="Resources\Skins\Default\Media\traktSeenIt.png" />
+    <Content Include="Resources\Skins\Default\Media\traktSeenItLibrary.png" />
+    <Content Include="Resources\Skins\Default\Media\traktUserProfile.png" />
+    <Content Include="Resources\Skins\Default\Media\traktWatchedIcon.png" />
+    <Content Include="Resources\Skins\Default\Media\traktWatchList.png" />
+    <Content Include="Resources\Skins\Default\Media\traktWatchListLibrary.png" />
+    <Content Include="Resources\Skins\Default\Trakt.AccountDialog.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Calendar.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Common.Facade.Episodes.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Common.Facade.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Common.Fanart.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Common.Properties.Episodes.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Common.Properties.Movies.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Common.Properties.People.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Common.Properties.Shows.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Common.Properties.Users.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Common.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Dashboard.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.List.Items.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Lists.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Network.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.RateDialog.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.RecentAdded.Episodes.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.RecentAdded.Movies.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.RecentShouts.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.RecentWatched.Episodes.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.RecentWatched.Movies.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Recommendations.Movies.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Recommendations.Shows.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Recommendations.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Related.Movies.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Related.Shows.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Search.Episodes.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Search.Movies.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Search.People.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Search.Shows.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Search.Users.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Search.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Season.Episodes.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Settings.Account.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Settings.General.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Settings.Plugins.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Settings.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Shouts.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Show.Seasons.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.SkinSettings.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Trending.Movies.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Trending.Shows.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.Trending.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.UserProfile.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.WatchList.Episodes.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.WatchList.Movies.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.WatchList.Shows.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.WatchList.xml" />
+    <Content Include="Resources\Skins\Default\Trakt.xml" />
+    <Content Include="Resources\Skins\Titan\DialogMultiSelect.xml" />
+    <Content Include="Resources\Skins\Titan\Media\basichome_button_trakt.png" />
+    <Content Include="Resources\Skins\Titan\Media\defaultTraktEpisode.png" />
+    <Content Include="Resources\Skins\Titan\Media\defaultTraktEpisodeBig.png" />
+    <Content Include="Resources\Skins\Titan\Media\defaultTraktPoster.png" />
+    <Content Include="Resources\Skins\Titan\Media\defaultTraktPosterBig.png" />
+    <Content Include="Resources\Skins\Titan\Media\defaultTraktUser.png" />
+    <Content Include="Resources\Skins\Titan\Media\defaultTraktUserBig.png" />
+    <Content Include="Resources\Skins\Titan\Media\hate.png" />
+    <Content Include="Resources\Skins\Titan\Media\heart-1.png" />
+    <Content Include="Resources\Skins\Titan\Media\heart-10.png" />
+    <Content Include="Resources\Skins\Titan\Media\heart-2.png" />
+    <Content Include="Resources\Skins\Titan\Media\heart-3.png" />
+    <Content Include="Resources\Skins\Titan\Media\heart-4.png" />
+    <Content Include="Resources\Skins\Titan\Media\heart-5.png" />
+    <Content Include="Resources\Skins\Titan\Media\heart-6.png" />
+    <Content Include="Resources\Skins\Titan\Media\heart-7.png" />
+    <Content Include="Resources\Skins\Titan\Media\heart-8.png" />
+    <Content Include="Resources\Skins\Titan\Media\heart-9.png" />
+    <Content Include="Resources\Skins\Titan\Media\heart-off.png" />
+    <Content Include="Resources\Skins\Titan\Media\hover_trakt.png" />
+    <Content Include="Resources\Skins\Titan\Media\Logos\trakt.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktActivityCollected.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktActivityHate.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktActivityList.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktActivityLove.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktActivityShout.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktActivityWatched.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktActivityWatching.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktActivityWatchlist.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktCollectionIcon.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktHate.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktHeart1.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktHeart10.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktHeart2.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktHeart3.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktHeart4.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktHeart5.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktHeart6.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktHeart7.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktHeart8.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktHeart9.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktLibrary.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktLove.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktNextWeek.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktSeenIt.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktSeenItLibrary.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktUserProfile.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktVIP.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktWatchedIcon.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktWatchList.png" />
+    <Content Include="Resources\Skins\Titan\Media\traktWatchListLibrary.png" />
+    <Content Include="Resources\Skins\Titan\Themes\Extended Two\BasicHome.Trakt.xml" />
+    <Content Include="Resources\Skins\Titan\Themes\Extended Two\Media\BasicHomeImages\Trakt.png" />
+    <Content Include="Resources\Skins\Titan\Themes\Extended Two\Trakt.SkinSettings.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Calendar.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Common.Background.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Common.Episodes.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Common.Fanart.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Common.Movies.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Common.People.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Common.Shows.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Common.Users.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Common.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Dashboard.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Favorited.Movies.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Favorited.Shows.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.List.Items.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Lists.Menu.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Lists.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Movies.Menu.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Network.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Person.Credits.Movies.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Person.Credits.Shows.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Person.Summary.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Popular.Movies.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Popular.Shows.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Popular.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.RateDialog.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.RecentAdded.Episodes.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.RecentAdded.Movies.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.RecentShouts.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.RecentWatched.Episodes.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.RecentWatched.Movies.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Recommendations.Movies.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Recommendations.Shows.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Recommendations.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Related.Movies.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Related.Shows.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Search.Episodes.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Search.Movies.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Search.People.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Search.Shows.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Search.Users.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Search.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Season.Episodes.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Settings.AccountAuth.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Settings.General.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Settings.Plugins.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Settings.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Shouts.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Show.Seasons.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.SkinSettings.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Trending.Movies.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Trending.Shows.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.Trending.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.TV.Menu.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.UserFavorite.Movies.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.UserFavorite.Shows.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.UserProfile.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.WatchList.Episodes.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.WatchList.Movies.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.WatchList.Shows.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.WatchList.xml" />
+    <Content Include="Resources\Skins\Titan\Trakt.xml" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
