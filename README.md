@@ -41,8 +41,9 @@ Authorize Application*, then follow the code shown on screen on trakt.tv.
 | Check | Result |
 |---|---|
 | Build x64 / x86 against MediaPortal 1.39 | Release build, 0 errors, assemblies AnyCPU |
-| Client x64 (1.39) | `PluginManager: '...\TraktPlugin.dll' file version: 6.0.7.999`, loaded, 0 errors |
-| Client x86 (1.39) | same, loaded from the test package |
+| Client x64 (1.39) | `PluginManager: '...\TraktPlugin.dll' file version: 6.0.7.999`, End loading 640 ms, 0 `SKIN: Missing` |
+| Client x86 (1.39) | same, End loading 553 ms, 0 `SKIN: Missing` |
+| TraktPlugin.log x64 | `Starting Trakt plugin. Version = '6.0.7.999'`, TMDB configuration fetched, `Unable to login to trakt.tv, access token is not set` (expected, not authorised), 0 exceptions |
 
 ## Building
 

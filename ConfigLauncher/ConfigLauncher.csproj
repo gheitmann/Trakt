@@ -120,10 +120,9 @@
     <Content Include="trakt-1024.ico" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\TraktPlugin\TraktPlugin.csproj">
-      <Project>{63cc7924-f7b5-47c9-92a4-08428d9c5f9c}</Project>
-      <Name>TraktPlugin</Name>
-    </ProjectReference>
+    <Reference Include="TraktPlugin">
+      <HintPath>..\build\x64\TraktPlugin.dll</HintPath>
+    </Reference>
   </ItemGroup>
   <Import Project="$(MSBuildBinPath)\Microsoft.CSHARP.Targets" />
   <ProjectExtensions>
