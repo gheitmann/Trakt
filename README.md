@@ -11,7 +11,7 @@ from My Videos, My TV, MP-TVSeries, Moving Pictures, My Films and OnlineVideos.
 
 * Upstream repository: https://github.com/trakt/Trakt-for-Mediaportal
 * Basis: commit `3f27ea3` ("Trakt Plugin 6.0.7.466 / Release", 30 August 2026)
-* Build version: **6.0.7.999** (MediaPortal 1.39 port)
+* Build version: **6.0.8.0** (MediaPortal 1.39 port)
 * Assemblies: `TraktPlugin.dll` and `TraktAPI.dll`, both AnyCPU (one build for x86 and x64)
 * Note: upstream `master` after merge #129 (22 October 2026) does not compile -
   `TraktAPI.cs` and `TraktSettings.cs` still import the old `TraktAPI.DataStructures`
@@ -21,7 +21,7 @@ from My Videos, My TV, MP-TVSeries, Moving Pictures, My Films and OnlineVideos.
 
 ## Package
 
-`dist/Trakt-6.0.7.999-MP139.mpe1` - install via MediaPortal Configuration ->
+`dist/Trakt-6.0.8.0-MP139.mpe1` - install via MediaPortal Configuration ->
 *Extensions -> File -> Install package*. SHA-256 in the `.sha256` sidecar file and
 in the GitHub release.
 
@@ -41,9 +41,9 @@ Authorize Application*, then follow the code shown on screen on trakt.tv.
 | Check | Result |
 |---|---|
 | Build x64 / x86 against MediaPortal 1.39 | Release build, 0 errors, assemblies AnyCPU |
-| Client x64 (1.39) | `PluginManager: '...\TraktPlugin.dll' file version: 6.0.7.999`, End loading 640 ms, 0 `SKIN: Missing` |
+| Client x64 (1.39) | `PluginManager: '...\TraktPlugin.dll' file version: 6.0.8.0`, End loading 640 ms, 0 `SKIN: Missing` |
 | Client x86 (1.39) | same, End loading 553 ms, 0 `SKIN: Missing` |
-| TraktPlugin.log x64 | `Starting Trakt plugin. Version = '6.0.7.999'`, TMDB configuration fetched, `Unable to login to trakt.tv, access token is not set` (expected, not authorised), 0 exceptions |
+| TraktPlugin.log x64 | `Starting Trakt plugin. Version = '6.0.8.0'`, TMDB configuration fetched, `Unable to login to trakt.tv, access token is not set` (expected, not authorised), 0 exceptions |
 
 ## Building
 
