@@ -21,12 +21,13 @@ from My Videos, My TV, MP-TVSeries, Moving Pictures, My Films and OnlineVideos.
 
 ## Package
 
-`dist/Trakt-6.0.8.0-MP139.mpe1` - install via MediaPortal Configuration ->
+`dist/Trakt-6.0.9.1-MP139.mpe1` - install via MediaPortal Configuration ->
 *Extensions -> File -> Install package*. SHA-256 in the `.sha256` sidecar file and
 in the GitHub release.
 
-Contents: plugin and API DLL, 78 language files, the Titan skin files for the
-Trakt windows with their category images. The configuration dialog is reachable
+Contents: plugin and API DLL and 39 language files. The package ships no skin
+files; the Trakt window layouts and their category images are maintained by the
+MediaPortal 1.39 skin projects. The configuration dialog is reachable
 from MediaPortal Configuration -> Plugins -> Trakt. The standalone `Trakt.exe`
 configuration launcher (upstream `ConfigLauncher` project) is not part of this
 package - it only needed its own x86/x64 builds upstream.
