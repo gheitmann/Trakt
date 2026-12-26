@@ -60,3 +60,15 @@ build the `.mpe1` from `MPEI/TraktInstaller.xmp2`:
 `xmp2_to_template.py` -> `MpeIndex packaging/template.xml packaging/indexed.xml` -> `package.py`.
 
 Origin and licence: see `NOTICE.md`.
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated screenshots from the MediaPortal 1.39 end-to-end verification (Trakt, x64, seeded test data):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Apollo | Main window | ![Trakt – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Apollo | Interaction state | ![Trakt – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Ares | Main window | ![Trakt – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
+| Ares | Interaction state | ![Trakt – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
