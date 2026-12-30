@@ -9,7 +9,7 @@ on:
       - edited
       - ready_for_review
     branches:
-      - master
+      - main
 
 jobs:
   build:
