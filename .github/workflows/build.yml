@@ -326,6 +326,8 @@ jobs:
     needs:
       - mpe
     if: always()
+    permissions:
+      actions: write
     steps:
       - name: Clear cache
         uses: easimon/wipe-cache@main
