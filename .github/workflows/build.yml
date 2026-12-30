@@ -74,7 +74,7 @@ jobs:
         uses: actions/cache/save@v6
         with:
           path: ${{ github.workspace }}
-          key: plugin
+          key: plugin-${{ github.sha }}
 
   changes:
     name: XMP2 / Changed
@@ -115,7 +115,7 @@ jobs:
         uses: actions/cache/restore@v6
         with:
           path: ${{ github.workspace }}
-          key: plugin
+          key: plugin-${{ github.sha }}
 
       - name: Git Checkout / MPE / XPath
         uses: actions/checkout@v7
@@ -298,6 +298,8 @@ jobs:
       - build
       - mpe
     if: always()
+    permissions:
+      actions: write
     steps:
       - name: Success
         if: ${{ !(contains(needs.*.result, 'failure')) }}
@@ -329,5 +331,15 @@ jobs:
     permissions:
       actions: write
     steps:
-      - name: Clear cache
-        uses: easimon/wipe-cache@main
+      - name: Clear stale plugin caches
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate "/repos/${GITHUB_REPOSITORY}/actions/caches?per_page=100" \
+            --jq '.actions_caches[] | select(.key | startswith("plugin")) | select(.key != "plugin-${{ github.sha }}") | .id' || true |
+          while read -r id; do
+            if [ -n "$id" ]; then
+              gh api --method DELETE -H 'Accept: application/vnd.github+json' \
+                "/repos/${GITHUB_REPOSITORY}/actions/caches/$id" || true
+            fi
+          done
