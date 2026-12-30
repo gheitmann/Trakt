@@ -163,7 +163,7 @@
     <control>
       <description>Rating Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>39</width>
       <height>36</height>
       <posX>798</posX>
@@ -360,7 +360,7 @@
     <control>
       <description>Movie Title value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>118</posX>
       <posY>332</posY>
       <width>555</width>
@@ -438,7 +438,7 @@
     <control>
       <description>Rating Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>39</width>
       <height>36</height>
       <posX>113</posX>
@@ -615,7 +615,7 @@
     <control>
       <description>listscroller bg</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>210</posX>
       <posY>542</posY>
       <width>211</width>
@@ -627,7 +627,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>265</posX>
       <posY>602</posY>
       <width>96</width>
@@ -647,7 +647,7 @@
     <control>
       <description>Shows</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>565</posX>
       <posY>360</posY>
       <width>555</width>
@@ -731,7 +731,7 @@
     <control>
       <description>Shows</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>118</posX>
       <posY>360</posY>
       <width>555</width>

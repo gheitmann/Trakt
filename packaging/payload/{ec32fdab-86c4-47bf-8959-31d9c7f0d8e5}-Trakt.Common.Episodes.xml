@@ -268,7 +268,7 @@
     <control>
       <description>Rating Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>39</width>
       <height>36</height>
       <posX>113</posX>
@@ -282,7 +282,7 @@
     <control>
       <description>Movie Title value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>118</posX>
       <posY>332</posY>
       <width>555</width>

@@ -144,7 +144,7 @@
     <control>
       <description>Poster shadow</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>105</posX>
       <posY>347</posY>
       <width>429</width>

@@ -156,7 +156,7 @@
     <!--            :: HIDDEN MENU ::           	 -->
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>0</posX>
       <posY>440</posY>
@@ -169,7 +169,7 @@
     </control>
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>858</posX>
       <posY>0</posY>
@@ -233,7 +233,7 @@
       <control>
         <description>Menu label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>116</posX>
         <posY>100</posY>
         <label>924</label>
@@ -248,7 +248,7 @@
       <control>
         <description>Jump to label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>116</posX>
         <posY>248</posY>
         <label>1065</label>
@@ -338,7 +338,7 @@
     <control>
       <description>Avatar</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>121</posX>
       <posY>256</posY>
       <height>380</height>
@@ -461,7 +461,7 @@
     <control>
       <description>Likes Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>52</width>
       <height>52</height>
       <posX>555</posX>
@@ -483,7 +483,7 @@
     <control>
       <description>Replies Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>52</width>
       <height>48</height>
       <posX>830</posX>

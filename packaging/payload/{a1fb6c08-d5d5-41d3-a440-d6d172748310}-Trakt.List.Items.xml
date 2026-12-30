@@ -180,7 +180,7 @@
     <control>
       <description>listscroller bg</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>210</posX>
       <posY>542</posY>
       <width>211</width>
@@ -193,7 +193,7 @@
 
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>265</posX>
       <posY>602</posY>
       <width>96</width>
@@ -230,7 +230,7 @@
     <control>
       <description>List Lines</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1222</posX>
       <posY>385</posY>
       <width>607</width>
@@ -418,7 +418,7 @@
 
     <!--            :: HIDDEN MENU ::           	 -->
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>0</posX>
       <posY>440</posY>
@@ -430,7 +430,7 @@
       <animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>858</posX>
       <posY>0</posY>
@@ -476,7 +476,7 @@
       <control>
         <description>Menu label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>116</posX>
         <posY>100</posY>
         <label>924</label>
@@ -856,7 +856,7 @@
     <control>
       <description>Rating Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>39</width>
       <height>36</height>
       <posX>798</posX>
@@ -870,7 +870,7 @@
     <control>
       <description>Rating Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>39</width>
       <height>36</height>
       <posX>798</posX>
@@ -884,7 +884,7 @@
     <control>
       <description>Rating Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>39</width>
       <height>36</height>
       <posX>798</posX>
@@ -898,7 +898,7 @@
     <control>
       <description>Rating Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>39</width>
       <height>36</height>
       <posX>798</posX>
@@ -1062,7 +1062,7 @@
     <control>
       <description>Movie Title value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1040</posX>
       <posY>332</posY>
       <width>700</width>
@@ -1080,7 +1080,7 @@
     <control>
       <description>Show Title value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1040</posX>
       <posY>332</posY>
       <width>700</width>
@@ -1098,7 +1098,7 @@
     <control>
       <description>Season Title value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1040</posX>
       <posY>332</posY>
       <width>700</width>
@@ -1116,7 +1116,7 @@
     <control>
       <description>Episode Title value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1040</posX>
       <posY>332</posY>
       <width>700</width>
@@ -1134,7 +1134,7 @@
     <control>
       <description>Person Name value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1040</posX>
       <posY>332</posY>
       <width>700</width>
@@ -1376,7 +1376,7 @@
     <control>
       <description>Rating Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>39</width>
       <height>36</height>
       <posX>1270</posX>
@@ -1390,7 +1390,7 @@
     <control>
       <description>Rating Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>39</width>
       <height>36</height>
       <posX>1270</posX>
@@ -1404,7 +1404,7 @@
     <control>
       <description>Rating Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>39</width>
       <height>36</height>
       <posX>1270</posX>

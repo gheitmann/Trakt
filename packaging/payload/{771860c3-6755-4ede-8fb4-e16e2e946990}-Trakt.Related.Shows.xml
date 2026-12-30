@@ -199,7 +199,7 @@
     <control>
       <description>List Lines</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1222</posX>
       <posY>385</posY>
       <width>607</width>
@@ -392,7 +392,7 @@
     <!--            :: HIDDEN MENU ::           	 -->
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>0</posX>
       <posY>440</posY>
@@ -405,7 +405,7 @@
     </control>
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>858</posX>
       <posY>0</posY>
@@ -468,7 +468,7 @@
       <control>
         <description>Menu label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>116</posX>
         <posY>100</posY>
         <label>924</label>
@@ -483,7 +483,7 @@
       <control>
         <description>Settings label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>116</posX>
         <posY>247</posY>
         <label>496</label>

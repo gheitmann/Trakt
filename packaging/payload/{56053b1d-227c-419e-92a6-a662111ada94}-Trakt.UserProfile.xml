@@ -44,7 +44,7 @@
     <control>
       <description>List Lines</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1196</posX>
       <posY>273</posY>
       <width>633</width>
@@ -133,7 +133,7 @@
     </control>
     <!--            :: HIDDEN MENU ::           	 -->
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>0</posX>
       <posY>440</posY>
@@ -181,7 +181,7 @@
       <control>
         <description>Menu label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>116</posX>
         <posY>100</posY>
         <label>924</label>
@@ -224,7 +224,7 @@
     <control>
       <description>Avatar</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>121</posX>
       <posY>256</posY>
       <height>380</height>
@@ -447,7 +447,7 @@
     <control>
       <description>Episodes Watched Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>324</posX>
       <posY>784</posY>
       <width>52</width>
@@ -473,7 +473,7 @@
     <control>
       <description>Episodes Collected Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>530</posX>
       <posY>784</posY>
       <width>52</width>
@@ -499,7 +499,7 @@
     <control>
       <description>Episodes Ratings Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>721</posX>
       <posY>782</posY>
       <width>60</width>
@@ -525,7 +525,7 @@
     <control>
       <description>Episode Shouts Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>911</posX>
       <posY>782</posY>
       <width>60</width>
@@ -566,7 +566,7 @@
     <control>
       <description>Shows Watched Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>324</posX>
       <posY>722</posY>
       <width>52</width>
@@ -592,7 +592,7 @@
     <control>
       <description>Shows Collected Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>530</posX>
       <posY>719</posY>
       <width>52</width>
@@ -618,7 +618,7 @@
     <control>
       <description>Shows Ratings Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>721</posX>
       <posY>719</posY>
       <width>60</width>
@@ -644,7 +644,7 @@
     <control>
       <description>Shows Shouts Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>911</posX>
       <posY>719</posY>
       <width>60</width>
@@ -685,7 +685,7 @@
     <control>
       <description>Movie Watched Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>324</posX>
       <posY>848</posY>
       <width>52</width>
@@ -711,7 +711,7 @@
     <control>
       <description>Movies Collected Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>530</posX>
       <posY>845</posY>
       <width>52</width>
@@ -737,7 +737,7 @@
     <control>
       <description>Movies Ratings Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>721</posX>
       <posY>845</posY>
       <width>60</width>
@@ -763,7 +763,7 @@
     <control>
       <description>Movies Shouts Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>911</posX>
       <posY>845</posY>
       <width>60</width>
