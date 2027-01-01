@@ -22,7 +22,7 @@ namespace TraktPlugin
     private static readonly Object lockObject = new object();
 
     #region Settings
-    static readonly int SettingsVersion = 14;
+    static readonly int SettingsVersion = 15;
 
     public static int MovingPictures { get; set; }
     public static int TVSeries { get; set; }
@@ -671,7 +671,18 @@ namespace TraktPlugin
             var response = TraktAPI.TraktAPI.GetUserSettings();
             if ( response != null && response.User != null )
             {
-              TraktLogger.Info( "User {0} successfully signed in and retrieved online settings from trakt.tv", response.User.Username );
+              TraktLogger.Info(
+                "User {0} successfully signed in and retrieved online settings from trakt.tv",
+                response.User.Username );
+
+              TraktLogger.Info(
+                "Account limits: Collection = {0}, Lists = {1}, ListItems = {2}, Watchlist = {3}, Favourites = {4}",
+                response.Limits.Collection.ItemCount,
+                response.Limits.List.Count,
+                response.Limits.List.ItemCount,
+                response.Limits.Watchlist.ItemCount,
+                response.Limits.Favourites.ItemCount );
+
               _AccountStatus = ConnectionState.Connected;
 
               // update username incase it has been updated online
@@ -813,7 +824,7 @@ namespace TraktPlugin
         SeasonEpisodesDefaultLayout = xmlreader.GetValueAsInt( cTrakt, cSeasonEpisodesDefaultLayout, 0 );
         DefaultTVCalendarView = xmlreader.GetValueAsInt( cTrakt, cDefaultTVCalendarView, 0 );
         DefaultTVCalendarStartDate = xmlreader.GetValueAsInt( cTrakt, cDefaultTVCalendarStartDate, 0 );
-        DefaultMovieCalendarView = xmlreader.GetValueAsInt( cTrakt, cDefaultMovieCalendarView, 0 );
+        DefaultMovieCalendarView = xmlreader.GetValueAsInt( cTrakt, cDefaultMovieCalendarView, 3 /* All Movies */ );
         DefaultMovieCalendarStartDate = xmlreader.GetValueAsInt( cTrakt, cDefaultMovieCalendarStartDate, 0 );
         DownloadFullSizeFanart = xmlreader.GetValueAsBool( cTrakt, cDownloadFullSizeFanart, false );
         DownloadFanart = xmlreader.GetValueAsBool( cTrakt, cDownloadFanart, true );
@@ -1539,6 +1550,12 @@ namespace TraktPlugin
             case 13:
               // new settings for the dashboard activity filter (Favorites)
               xmlreader.RemoveEntry( cTrakt, cDashboardActivityFilter );
+              currentSettingsVersion++;
+              break;
+            case 14:
+              // calendar views updated
+              xmlreader.RemoveEntry( cTrakt, cDefaultTVCalendarView );
+              xmlreader.RemoveEntry( cTrakt, cDefaultMovieCalendarView );
               currentSettingsVersion++;
               break;
           }

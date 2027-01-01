@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <PackageClass xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Version>2.0</Version>
   <Groups>
@@ -1547,16 +1547,16 @@ Click Next to continue or Cancel to exit Setup.
     <Version>
       <Major>6</Major>
       <Minor>0</Minor>
-      <Build>7</Build>
-      <Revision>0</Revision>
+      <Build>9</Build>
+      <Revision>2</Revision>
     </Version>
     <ExtensionDescription>Trakt actively keeps a record of what TV shows and movies you are watching. Based on your favorites, your friends, and the community, trakt recommends other TV shows and movies.
 
 Trakt will also synchronize your watched flags across multiple installations.</ExtensionDescription>
-    <VersionDescription>* Fixed a crash when liking a comment</VersionDescription>
+    <VersionDescription>* Synced with upstream 6.0.7.484: account limits and permissions, rate-limit retry handling, cache-backed library counts, calendar streaming/finale filters, secure TMDb API key handling.</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation>https://github.com/Mediaportal-Plugin-Team/Trakt-for-Mediaportal/releases/download/v[Version]/TraktPlugin-v[Version].mpe1</OnlineLocation>
-    <ReleaseDate>2026-08-30T13:13:13</ReleaseDate>
+    <ReleaseDate>2027-01-01T00:00:00</ReleaseDate>
     <Tags>trakt,tv shows,movies,mp-tvseries,movingpictures,my videos,my films</Tags>
     <PlatformCompatibility>AnyCPU</PlatformCompatibility>
     <Location>.\Release\TraktPlugin-v[Version].mpe1</Location>

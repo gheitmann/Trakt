@@ -7,3 +7,5 @@ _incoming/
 packaging/indexed.xml
 bin/
 obj/
+
+/.vscode

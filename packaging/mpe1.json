@@ -5,13 +5,13 @@
     6,
     0,
     9,
-    1
+    2
   ],
   "author": "gheitmann",
   "homepage": "https://github.com/gheitmann/Trakt",
   "forum_page": "https://github.com/gheitmann/Trakt",
   "description": "Trakt plugin for MediaPortal 1.39.",
-  "release_date": "2026-12-25T00:00:00",
+  "release_date": "2027-01-01T00:00:00",
   "files": [
     {
       "local": "packaging/payload/{0b27deae-de56-414c-b912-32221b6ef752}-TraktPlugin.dll",
