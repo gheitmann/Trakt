@@ -1,5 +1,13 @@
 # Trakt for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/trakt/Trakt-for-Mediaportal
+- Original author(s): Damien Haynes (ltfearme) and the Trakt for MediaPortal contributors
+- Licence: GNU General Public License v3.0 (see LICENSE).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Trakt plugin for MediaPortal 1.39 (x86 + x64) - unofficial port of the upstream
 `trakt/Trakt-for-Mediaportal` plugin via `Mediaportal-Plugin-Team/Trakt-for-Mediaportal` (6.0.7.484).
 
